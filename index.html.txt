@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Bar Crawl</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(#c62828, #ad1457, #0d47a1);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 40px 20px;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #ffeb3b;
+            margin-top: 40px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .events {
+            margin: 40px auto;
+            max-width: 900px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .card {
+            width: 260px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            background: rgba(0,0,0,0.25);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🎄 Holiday Bar Crawl ✡️</h1>
+    <p>Celebrate the season with Christmas cheer and Hanukkah warmth as we tour the best festive bars in town!</p>
+</header>
+
+<h2>🌟 Event Highlights</h2>
+<div class="events">
+
+    <div class="card">
+        <h3>Christmas Cocktail Stop</h3>
+        <p>Peppermint martinis, gingerbread shots, and a visit from Santa himself!</p>
+    </div>
+
+    <div class="card">
+        <h3>Hanukkah Happy Hour</h3>
+        <p>Try themed drinks like the Blue Dreidel and enjoy jelly-filled donut bites.</p>
+    </div>
+
+    <div class="card">
+        <h3>Ugly Sweater Contest</h3>
+        <p>Wear your worst—and win prizes for the most creative holiday outfit.</p>
+    </div>
+
+    <div class="card">
+        <h3>Menorah Light-Up Stop</h3>
+        <p>A warm and meaningful moment with music, candles, and celebration.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 Holiday Bar Crawl • Festive fun for everyone!</p>
+</footer>
+
+</body>
+</html>
